@@ -2,10 +2,10 @@
 
 Design, vídeo, foto e movimento em um só programa, para Windows, Linux e Android.
 
-## Baixar a versão 1.0
-- **Windows 10 e 11 (64 bits):** [VeyraStudio-1.0-Windows-instalador.exe](https://github.com/valdickrodrigues07-prog/veyra/releases/download/v1.0/VeyraStudio-1.0-Windows-instalador.exe)
-- **Linux (64 bits):** [VeyraStudio-1.0-Linux.run](https://github.com/valdickrodrigues07-prog/veyra/releases/download/v1.0/VeyraStudio-1.0-Linux.run)
-- **Android 10 ou mais novo (64 bits), em teste:** [VeyraStudio-1.0-Android.apk](https://github.com/valdickrodrigues07-prog/veyra/releases/download/v1.0/VeyraStudio-1.0-Android.apk)
+## Baixar a versão 1.0.1
+- **Windows 10 e 11 (64 bits):** [VeyraStudio-1.0.1-Windows-instalador.exe](https://github.com/valdickrodrigues07-prog/veyra/releases/download/v1.0.1/VeyraStudio-1.0.1-Windows-instalador.exe)
+- **Linux (64 bits):** [VeyraStudio-1.0.1-Linux.run](https://github.com/valdickrodrigues07-prog/veyra/releases/download/v1.0.1/VeyraStudio-1.0.1-Linux.run)
+- **Android 10 ou mais novo (64 bits), em teste:** [VeyraStudio-1.0.1-Android.apk](https://github.com/valdickrodrigues07-prog/veyra/releases/download/v1.0.1/VeyraStudio-1.0.1-Android.apk)
 
 ## O que faz
 - **Design:** 111 modelos, texto, formas, páginas, cores da marca e variações a partir de planilha.
@@ -21,7 +21,7 @@ Design, vídeo, foto e movimento em um só programa, para Windows, Linux e Andro
 
 **Linux:** rode sem sudo. Precisa de internet durante a instalação, para baixar cerca de 300 MB.
 ```
-sh VeyraStudio-1.0-Linux.run
+sh VeyraStudio-1.0.1-Linux.run
 ```
 Se faltar algo do sistema, o instalador diz o que instalar. Foi testado de forma automática no Ubuntu 24.04; outras distribuições e computadores comuns ainda não foram testados.
 
